@@ -1,0 +1,41 @@
+# Dependencies
+node_modules
+/.pnp
+.pnp.js
+
+# Testing
+/coverage
+
+# Production
+/dist
+/build
+
+# Electron (not needed for web app)
+electron/
+electron-builder.yml
+build-windows.bat
+BUILD_INSTRUCTIONS.md
+*.exe
+*.dmg
+*.AppImage
+*.blockmap
+
+# Misc
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+
